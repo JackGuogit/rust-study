@@ -1,0 +1,6 @@
+{
+  "lldb.cargo": "/home/codespace/.cargo/bin/cargo",
+  "lldb.adapterEnv": {
+    "PATH": "/home/codespace/.cargo/bin:${env:PATH}"
+  }
+}

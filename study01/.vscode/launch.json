@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "lldb",
+      "request": "launch",
+      "name": "Debug Rust binary",
+      "cargo": {
+        "args": [
+          "build"
+        ],
+        "filter": {
+          "name": "study01"
+        }
+      },
+      "cwd": "${workspaceFolder}",
+      "args": []
+    }
+  ]
+}
